@@ -1,0 +1,22 @@
+{
+  "why": "Read by hand from the annual reports, where the automatic extraction missed a company or mixed two bases.",
+  "figures": {
+    "LTM": {
+      "page": 224,
+      "unit": "INR crore",
+      "revenue": { "previous": 38008.1, "latest": 42307.6 },
+      "profit": { "previous": 4598.7, "latest": 5018.1 }
+    },
+    "ITC": {
+      "page": 255,
+      "unit": "INR crore",
+      "profit": { "previous": 19730.62, "latest": 20689.47 }
+    }
+  },
+  "notes": {
+    "ITC": "The previous year's profit leaves out ₹15,016 crore from discontinued operations, mostly a one-off gain. Including it, reported profit was ₹34,747 crore. ITC's revenue also includes ₹11,045 crore of excise duty in the latest year, which lowers its margin.",
+    "HDFCBANK": "Revenue is total income: interest earned before interest paid, plus other income. JPMorgan reports revenue after interest paid, so the two are not comparable.",
+    "JPM": "Revenue is after interest paid. HDFC Bank's is before it, so the two are not comparable.",
+    "LTM": "Profit for the latest year is after ₹528 crore of exceptional costs."
+  }
+}

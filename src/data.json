@@ -1,0 +1,276 @@
+[
+  {
+    "ticker": "ACN",
+    "name": "Accenture",
+    "market": "US",
+    "sector": "IT services",
+    "yearEnd": "2026-08-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
+    "revenue": {
+      "previous": 69672.977,
+      "latest": 74183.445,
+      "page": null
+    },
+    "profit": {
+      "previous": 7678.433,
+      "latest": 8367.056,
+      "page": null
+    }
+  },
+  {
+    "ticker": "AAPL",
+    "name": "Apple",
+    "market": "US",
+    "sector": "Big tech",
+    "yearEnd": "2026-09-26",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "revenue": {
+      "previous": 416161.0,
+      "latest": 478834.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 112010.0,
+      "latest": 132175.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "KO",
+    "name": "Coca-Cola",
+    "market": "US",
+    "sector": "Consumer goods",
+    "yearEnd": "2025-12-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+    "revenue": {
+      "previous": 47061.0,
+      "latest": 47941.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 10631.0,
+      "latest": 13107.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "CTSH",
+    "name": "Cognizant",
+    "market": "US",
+    "sector": "IT services",
+    "yearEnd": "2025-12-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm",
+    "revenue": {
+      "previous": 19736.0,
+      "latest": 21108.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 2240.0,
+      "latest": 2230.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "HDFCBANK",
+    "name": "HDFC Bank",
+    "market": "IN",
+    "sector": "Banking",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29735_HDFCBANK_2025_2026_A_12667766_11072026001055.pdf",
+    "revenue": {
+      "previous": 4709159.3,
+      "latest": 4954628.1,
+      "page": 497
+    },
+    "profit": {
+      "previous": 707922.5,
+      "latest": 760259.7,
+      "page": 497
+    },
+    "note": "Revenue is total income: interest earned before interest paid, plus other income. JPMorgan reports revenue after interest paid, so the two are not comparable."
+  },
+  {
+    "ticker": "INFY",
+    "name": "Infosys",
+    "market": "IN",
+    "sector": "IT services",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29313_INFY_2025_2026_U_8985411_30052026200413.pdf",
+    "revenue": {
+      "previous": 1629900.0,
+      "latest": 1786500.0,
+      "page": 288
+    },
+    "profit": {
+      "previous": 267130.0,
+      "latest": 294400.0,
+      "page": 289
+    }
+  },
+  {
+    "ticker": "ITC",
+    "name": "ITC",
+    "market": "IN",
+    "sector": "Consumer goods",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29459_ITC_2025_2026_A_14678177_26062026165422.pdf",
+    "revenue": {
+      "previous": 816127.8,
+      "latest": 899133.3,
+      "page": 255
+    },
+    "profit": {
+      "page": 255,
+      "previous": 197306.2,
+      "latest": 206894.7
+    },
+    "note": "The previous year's profit leaves out ₹15,016 crore from discontinued operations, mostly a one-off gain. Including it, reported profit was ₹34,747 crore. ITC's revenue also includes ₹11,045 crore of excise duty in the latest year, which lowers its margin."
+  },
+  {
+    "ticker": "JPM",
+    "name": "JPMorgan Chase",
+    "market": "US",
+    "sector": "Banking",
+    "yearEnd": "2025-12-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+    "revenue": {
+      "previous": 177556.0,
+      "latest": 182447.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 58471.0,
+      "latest": 57048.0,
+      "page": null
+    },
+    "note": "Revenue is after interest paid. HDFC Bank's is before it, so the two are not comparable."
+  },
+  {
+    "ticker": "LTM",
+    "name": "LTIMindtree",
+    "market": "IN",
+    "sector": "IT services",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29256_LTM_2025_2026_A_11452441_08052026131448.pdf",
+    "revenue": {
+      "page": 224,
+      "previous": 380081.0,
+      "latest": 423076.0
+    },
+    "profit": {
+      "page": 224,
+      "previous": 45987.0,
+      "latest": 50181.0
+    },
+    "note": "Profit for the latest year is after ₹528 crore of exceptional costs."
+  },
+  {
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "market": "US",
+    "sector": "Big tech",
+    "yearEnd": "2026-06-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "revenue": {
+      "previous": 281724.0,
+      "latest": 331839.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 101832.0,
+      "latest": 133749.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "PG",
+    "name": "Procter & Gamble",
+    "market": "US",
+    "sector": "Consumer goods",
+    "yearEnd": "2026-06-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+    "revenue": {
+      "previous": 84284.0,
+      "latest": 87032.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 15974.0,
+      "latest": 16046.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "RELIANCE",
+    "name": "Reliance Industries",
+    "market": "IN",
+    "sector": "Conglomerate",
+    "yearEnd": "2026-03-31",
+    "source": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2025-26.pdf",
+    "revenue": {
+      "previous": 9801360.0,
+      "latest": 10756750.0,
+      "page": 101
+    },
+    "profit": {
+      "previous": 696480.0,
+      "latest": 807750.0,
+      "page": 101
+    }
+  },
+  {
+    "ticker": "TCS",
+    "name": "Tata Consultancy Services",
+    "market": "IN",
+    "sector": "IT services",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29263_TCS_2025_2026_A_17427580_15052026234830.pdf",
+    "revenue": {
+      "previous": 2553240.0,
+      "latest": 2670210.0,
+      "page": 168
+    },
+    "profit": {
+      "previous": 485530.0,
+      "latest": 492100.0,
+      "page": 168
+    }
+  },
+  {
+    "ticker": "WMT",
+    "name": "Walmart",
+    "market": "US",
+    "sector": "Retail",
+    "yearEnd": "2026-01-31",
+    "source": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+    "revenue": {
+      "previous": 680985.0,
+      "latest": 713163.0,
+      "page": null
+    },
+    "profit": {
+      "previous": 19436.0,
+      "latest": 21893.0,
+      "page": null
+    }
+  },
+  {
+    "ticker": "WIPRO",
+    "name": "Wipro",
+    "market": "IN",
+    "sector": "IT services",
+    "yearEnd": "2026-03-31",
+    "source": "https://nsearchives.nseindia.com/annual_reports/AR_29427_WIPRO_2025_2026_A_8877705_22062026190140.pdf",
+    "revenue": {
+      "previous": 890884.0,
+      "latest": 926240.0,
+      "page": 297
+    },
+    "profit": {
+      "previous": 131354.0,
+      "latest": 131974.0,
+      "page": 298
+    }
+  }
+]
